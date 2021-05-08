@@ -14,6 +14,6 @@
   * [Plugins](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-Plugins)
   * [TouchPortal](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-TouchPortal)
 * How the SDK works
-  * TODO: Sockets
+  * [Sockets](https://github.com/oddbear/TouchPortalSDK/wiki/Sockets)
   * [Threads](https://github.com/oddbear/TouchPortalSDK/wiki/Threads)
   * [Other SDKs](https://github.com/oddbear/TouchPortalSDK/wiki/Other-SDKs)
