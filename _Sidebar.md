@@ -1,4 +1,4 @@
-* [Home](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki)
+* [Home](https://github.com/oddbear/TouchPortalSDK/wiki)
 * Development
   * TODO: Entry.tp
   * TODO: Actions
