@@ -4,6 +4,9 @@ Things I do to check when a Device (ex. iPad) cannot connect to TouchPortal:
 > Click the refresh button.<br />
 > Close the App and Start it again.
 
+### Is the device connected
+> Look at he Buttom right corner in the TouchPortal UI, it should be a green circle with text like `Connected to ...`
+
 ### Bind network adapter
 >Bottom left corner in the TouchPortal UI, is this set to the correct adapter?
 
