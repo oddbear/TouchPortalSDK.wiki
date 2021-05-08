@@ -1,4 +1,24 @@
 ### Getting started
+Before you do anything, you would need to create a `entry.tp` file, and pick a unique id for your plugin.
+
+1. Create a folder under `%appdata%\TouchPortal\plugins\`, ex. `%appdata%\TouchPortal\plugins\SamplePlugin\`
+2. Create or copy the `entry.tp` file here. With the required properties.
+```json
+{
+  "sdk": 3,
+  "version": 1,
+  "name": "Sample Plugin",
+  "id": "Plugin.Id",
+  "categories": []
+}
+```
+>Categories must be filled inn at some point. But may not be required for simple a hello world example.<br />
+`Plugin.Id` should be changed to some unique id.
+3. Restart TouchPortal and Trust the plugin.
+> It should now show under the plugins dropdown in `settings > plug-ins`.<br />
+No code should be required yet. Actions, events, etc. you must add to categories.
+
+### Getting started (code)
 To start the SDK you need to do tree things:
 
 1. Implement the interface `ITouchPortalEventHandler`
