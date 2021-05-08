@@ -5,6 +5,7 @@
   * TODO: Events
   * TODO: Lists
   * TODO: Parallelization
+  * TODO: Graphics / Images
 * Troubleshooting
   * [Plugins](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-Plugins)
   * [TouchPortal](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-TouchPortal)
