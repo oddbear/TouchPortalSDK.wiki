@@ -33,5 +33,7 @@ However, the Windows version will be more tested, as it's more common. And if th
 ### Future updates/changes?
 I would like to see more samples and examples, tips and tricks. Actually anything that can help you making better plugins.<br />
 
+Could be nice with a github action thingy that checks the entry.tp version for creating new releases.
+
 Another thing I have looked at, is generating the entry.tp file. I do have a repository that does a lot of the same things as the [TP Java SDK](https://github.com/ChristopheCVB/TouchPortalPluginSDK), using Source Generators etc.<br />
 However, even though this code works, it's just a proof of concept, with pretty poor code quality that does not deserve to be public available. But if you want this to happen, or want to see the code, please tell me.
