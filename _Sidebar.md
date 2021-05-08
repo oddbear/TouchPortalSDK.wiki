@@ -1,0 +1,12 @@
+* [Home](https://github.com/oddbear/GoXLR-TouchPortal-Plugin/wiki)
+* Development
+  * TODO: Entry.tp
+  * TODO: Actions
+  * TODO: Events
+  * TODO: Lists
+* Troubleshooting
+  * [Plugins](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-Plugins)
+  * [TouchPortal](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-TouchPortal)
+* How the SDK works
+  * TODO: Sockets
+  * TODO: Threads
