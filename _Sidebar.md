@@ -1,11 +1,13 @@
 * [Home](https://github.com/oddbear/TouchPortalSDK/wiki)
 * Development
+  * TODO: Getting started
   * TODO: Entry.tp
   * TODO: Actions
   * TODO: Events
   * TODO: Lists
   * TODO: Parallelization
   * TODO: Graphics / Images
+  * TODO: Debugging
   * TODO: Create a .tpp package
 * Troubleshooting
   * [Plugins](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-Plugins)
