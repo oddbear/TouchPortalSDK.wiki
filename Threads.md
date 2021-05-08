@@ -9,6 +9,7 @@ This is also the most common way of doing this.
 
 The listener thread can be closes in this scenarios:
 - Socket closed (message returned is null), ex. TouchPortal Exits.
+- IOException is thrown.
 - Close message is sent. ex. Plugin was stopped from Settings.
 - Plugin closes. ex. Developer Calls the Close method.
 
