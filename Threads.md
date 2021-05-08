@@ -7,6 +7,7 @@ This is also the most common way of doing this.
 
 ```csharp
 _listenerThread = new Thread(ListenerThread) { IsBackground = false };
+_listenerThread.Start();
 
 private void ListenerThread()
 {
