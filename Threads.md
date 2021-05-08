@@ -5,6 +5,34 @@ The listener thread will then become the "new main" thread.
 
 This is also the most common way of doing this.
 
+```csharp
+_listenerThread = new Thread(ListenerThread) { IsBackground = false };
+
+private void ListenerThread()
+{
+    while (true)
+    {
+        try
+        {
+            var message = _streamReader.ReadLine()
+                  ?? throw new IOException("Socket closed.");
+
+            //React on the message/event here:
+            Console.WriteLine(message);
+        }
+        catch (IOException exception)
+        {
+            //Do some close logic.
+            return;
+        }
+        catch (Exception exception)
+        {
+            //Ignore, log, etc.
+        }
+    }
+}
+```
+
 ## Close / Exceptions
 
 The listener thread can be closes in this scenarios:
@@ -20,11 +48,14 @@ This way the plugin will exit, even if there are other foreground threads runnin
 ## Why not async/await?
 Async/await is a good approach in two scenarios _responsiveness_ and _scalability_.<br />
 None of these fit well for the kind of task of this SDK, so for now we don't se any reason to use the async implementation.<br />
+
 It would also introduce a lot of drawbacks like:
 - A listener thread must still be created, and then we a lot more threads in the process.
 - Adds complexity to the design.
 - More edge-cases can occur, think: Mono, dotnet, FullFramework, linux, mac, windows etc.
 - Harder for non-experienced developers.
+
+Therefor we use `ReadLine` and not `ReadLineAsync` in this SDK.
 
 However, you are free to use async await for parallelization of your actions.<br />
 Or if you use another approach, please tell us about it. :)
