@@ -16,3 +16,4 @@
 * How the SDK works
   * TODO: Sockets
   * TODO: Threads
+  * TODO: Other SDKs
