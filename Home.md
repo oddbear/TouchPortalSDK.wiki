@@ -4,7 +4,7 @@ Welcome to the TouchPortalSDK wiki!
 
 Or just read the [API Documentation from TouchPortal](https://www.touch-portal.com/api/).
 
-Another pro tip, the people on the [TouchPortal discord server](https://discord.com/invite/MgxQb8r) are really friendly, and the plugin developers there are very helpful.
+A protip, the people on the [TouchPortal discord server](https://discord.com/invite/MgxQb8r) are really friendly, and the plugin developers there are very helpful.
 
 ### Goals of this SDK:
 
