@@ -1,6 +1,6 @@
 * [Home](https://github.com/oddbear/TouchPortalSDK/wiki)
 * Development
-  * TODO: Getting started
+  * [Getting started](https://github.com/oddbear/TouchPortalSDK/wiki/Getting-started)
   * TODO: Entry.tp
   * TODO: Actions
   * TODO: Events
