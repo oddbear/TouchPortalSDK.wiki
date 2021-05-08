@@ -1,3 +1,7 @@
+### Have TouchPortal loaded the license?
+> Custom plugins does not work if the license is not loaded.<br />
+> Open the UI, and it should be quite noisy about this.
+
 ### Is the plugin port open?
 > From `PowerShell.exe` run the command `Get-Process -Id (Get-NetTCPConnection -LocalPort 12136).OwningProcess`. <br />
 > It should print something like (numbers will be different):<br />
