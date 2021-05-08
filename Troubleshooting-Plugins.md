@@ -1,5 +1,6 @@
 ### Have TouchPortal loaded the license?
 > Custom plugins does not work if the license is not loaded.<br />
+> Yes... you need to pay to be able to develop.<br />
 > Open the UI, and it should be quite noisy about this.
 
 ### Is the plugin port open?
