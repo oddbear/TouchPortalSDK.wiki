@@ -4,6 +4,7 @@
   * TODO: Entry.tp
   * TODO: Actions
   * TODO: Events
+  * TODO: States
   * TODO: Lists
   * TODO: Parallelization
   * TODO: Graphics / Images
