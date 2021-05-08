@@ -15,5 +15,5 @@
   * [TouchPortal](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-TouchPortal)
 * How the SDK works
   * TODO: Sockets
-  * TODO: Threads
+  * [Threads](https://github.com/oddbear/TouchPortalSDK/wiki/Threads)
   * [Other SDKs](https://github.com/oddbear/TouchPortalSDK/wiki/Other-SDKs)
