@@ -58,14 +58,15 @@ Wrap this then with a `try/catch` before calling anything, and handle it yoursel
 Async/await is a good approach in two scenarios _responsiveness_ and _scalability_.<br />
 None of these fit well for the kind of task of this SDK, so for now we don't se to much reason to use the async implementation yet.<br />
 
-It would also introduce a lot of drawbacks like:
+It might also introduce a lot of drawbacks like:
 - A listener thread must still be created, and then we a lot more threads in the process.
 - Adds complexity to the design.
 - More edge-cases can occur, think: Mono, dotnet, FullFramework, linux, mac, windows etc.
 - Harder for non-experienced developers.
 
-Therefor we use `ReadLine` and not `ReadLineAsync` in this SDK.<br />
-We are open to the idea to implement this using Async calls instead, however, this needs to be planned and executed well, and today, just not worth it.
+Therefor we use `ReadLine` and not `ReadLineAsync` in this SDK today.<br />
+We are open to the idea to implement this using Async calls instead, however, this needs to be planned and executed well...<br />
+and right now, it's just not worth it.
 
 However, you are free to use async await for parallelization of your actions.<br />
 Or if you use another approach, please tell us about it. :)
