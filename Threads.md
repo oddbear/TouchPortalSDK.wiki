@@ -53,7 +53,8 @@ All methods of the `ITouchPortalEventHandler` will be called from the listener t
 At least it is room for improvements here.
 - Exceptions are swallowed by a global exception handler.
 > However, you might get some issued if using `async void`, that escapes this handler.<br />
-Wrap this then with a `try/catch` before calling anything, and handle it yourself.
+Wrap this then with a `try/catch` before calling anything, and handle it yourself.<br />
+This might be fixed with a custom SynchronizationContext, but that is probably not worth it.
 
 ## Why not async/await?
 Async/await is a good approach in two scenarios _responsiveness_ and _scalability_.<br />
