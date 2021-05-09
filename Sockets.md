@@ -13,7 +13,7 @@ var socketAddress = new IPEndPoint(ipAddress, 12136);
 var socket = new Socket(AddressFamily.InterNetwork, SocketType.Stream, ProtocolType.Tcp);
 socket.Connect(socketAddress);
 
-var encoder = new UTF8Encoding(false);
+var encoder = new UTF8Encoding(false); //false: Without BOM
 
 var streamWriter = new StreamWriter(new NetworkStream(socket), encoder) { AutoFlush = true };
 var streamReader = new StreamReader(new NetworkStream(socket), encoder);
