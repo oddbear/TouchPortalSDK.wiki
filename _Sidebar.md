@@ -17,4 +17,5 @@
   * [Message types](https://github.com/oddbear/TouchPortalSDK/wiki/MessageTypes)
   * [Sockets](https://github.com/oddbear/TouchPortalSDK/wiki/Sockets)
   * [Threads](https://github.com/oddbear/TouchPortalSDK/wiki/Threads)
+  * TODO: Exceptions
 * [Other SDKs](https://github.com/oddbear/TouchPortalSDK/wiki/Other-SDKs)
