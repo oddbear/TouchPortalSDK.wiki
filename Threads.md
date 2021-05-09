@@ -34,7 +34,7 @@ private void ListenerThread()
 }
 ```
 
-## Close / Exceptions
+## SDK Close / Exceptions
 
 The listener thread can be closes in this scenarios:
 - Socket closed (message returned is null), ex. TouchPortal Exits.
@@ -46,6 +46,14 @@ When the listener thread is closed, it would normally take down the whole proces
 However, to be sure, it could be a good idea to call `Environment.Exit(0);` from your plugin `OnClosedEvent` Method. <br />
 This way the plugin will exit, even if there are other foreground threads running.
 
+### Plugin Exceptions
+All methods of the `ITouchPortalEventHandler` will be called from the listener thread.
+- By default the listener thread is locked until the call returns.
+> This might be changed in the future, if we run the plugin logic on a ThreadPool thread instead.
+- Exceptions are swallowed by a global exception handler.
+> However, you might get some issued if using `async void`, that escapes this handler.<br />
+Wrap this then with a `try/catch` before calling anything, and handle it yourself.
+
 ## Why not async/await?
 Async/await is a good approach in two scenarios _responsiveness_ and _scalability_.<br />
 None of these fit well for the kind of task of this SDK, so for now we don't se any reason to use the async implementation.<br />
@@ -56,7 +64,8 @@ It would also introduce a lot of drawbacks like:
 - More edge-cases can occur, think: Mono, dotnet, FullFramework, linux, mac, windows etc.
 - Harder for non-experienced developers.
 
-Therefor we use `ReadLine` and not `ReadLineAsync` in this SDK.
+Therefor we use `ReadLine` and not `ReadLineAsync` in this SDK.<br />
+We are open to the idea to implement this using Async calls instead, however, this needs to be planned and executed well, and today, just not worth it.
 
 However, you are free to use async await for parallelization of your actions.<br />
 Or if you use another approach, please tell us about it. :)
