@@ -56,7 +56,7 @@ Wrap this then with a `try/catch` before calling anything, and handle it yoursel
 
 ## Why not async/await?
 Async/await is a good approach in two scenarios _responsiveness_ and _scalability_.<br />
-None of these fit well for the kind of task of this SDK, so for now we don't se any reason to use the async implementation.<br />
+None of these fit well for the kind of task of this SDK, so for now we don't se to much reason to use the async implementation yet.<br />
 
 It would also introduce a lot of drawbacks like:
 - A listener thread must still be created, and then we a lot more threads in the process.
