@@ -69,4 +69,5 @@ We are open to the idea to implement this using Async calls instead, however, th
 and right now, it's just not worth it.
 
 However, you are free to use async await for parallelization of your actions.<br />
+Or come up with some ideas...<br />
 Or if you use another approach, please tell us about it. :)
