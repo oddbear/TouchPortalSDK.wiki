@@ -49,7 +49,7 @@ This way the plugin will exit, even if there are other foreground threads runnin
 ### Plugin Exceptions
 All methods of the `ITouchPortalEventHandler` will be called from the listener thread.
 - By default the listener thread is locked until the call returns.
-> This might be changed in the future, if we run the plugin logic on a ThreadPool Thread or a Dispatcher/Execution Thread instead.<br />
+> This might be changed in the future, if we run the plugin logic on a ThreadPool/Dispatcher/Execution thread instead.<br />
 At least it is room for improvements here.
 - Exceptions are swallowed by a global exception handler.
 > However, you might get some issued if using `async void`, that escapes this handler.<br />
