@@ -16,7 +16,7 @@ private void ListenerThread()
         try
         {
             var message = _streamReader.ReadLine()
-                  ?? throw new IOException("Socket closed.");
+                  ?? throw new IOException("Socket closed."); //Catch right underneath, and then the thread exits.
 
             //React on the message/event here:
             Console.WriteLine(message);
