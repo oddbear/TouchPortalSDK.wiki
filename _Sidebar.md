@@ -9,7 +9,7 @@
   * [Parallelization](https://github.com/oddbear/TouchPortalSDK/wiki/Parallelization)
   * TODO: Graphics / Images
   * TODO: Plugins with GUI
-  * TODO: Debugging
+  * [Debugging](https://github.com/oddbear/TouchPortalSDK/wiki/Debugging)
   * [Create a .tpp package](https://github.com/oddbear/TouchPortalSDK/wiki/Create-a-.tpp-package)
 * Troubleshooting
   * [Plugins](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-Plugins)
