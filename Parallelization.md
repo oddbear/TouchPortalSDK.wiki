@@ -1,3 +1,7 @@
+The code under might be the default at some point for all plugins. But for now, to keep things simple, we only have a synchronous implementation.
+
+Please tell us if you do something similar to the example under, and want us to either update the documentation, and/or references to your projects as an example.
+
 For simple parallelization you can make a extension that executes each event on a ThreadPool thread instead.
 
 ```csharp
