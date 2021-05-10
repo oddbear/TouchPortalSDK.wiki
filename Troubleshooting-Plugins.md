@@ -21,6 +21,7 @@
 > | 347| 36 | 18628 | 21380 | 0.38 | 36964 | 1 | Plugin B
 
 ### Check logs in TouchPortal.
+> You should be able to see something like `16:23:32.985 - [LOG] (Plugin Instance) ...`
 
 ### Check that the plugin is started.
 >From TouchPortal UI > Settings > Plug-ins > Select Plugin > Start / Stop
