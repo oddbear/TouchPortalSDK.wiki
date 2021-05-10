@@ -3,7 +3,7 @@ Before you do anything, you would need to create a `entry.tp` file, and pick a u
 
 1. Create a folder under `%appdata%\TouchPortal\plugins\`, ex. `%appdata%\TouchPortal\plugins\SamplePlugin\`
 2. Create or copy the `entry.tp` file here. With the required properties.<br />
-_(example: an absolute minimum required on time of writing)_
+_(example: an absolute minimum required on the time of writing)_
 ```json
 {
   "sdk": 3,
