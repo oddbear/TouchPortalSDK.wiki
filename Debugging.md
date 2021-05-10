@@ -11,4 +11,7 @@ You can then start the plugin in debug mode, from Visual Studio, and everything 
 As long as the plugin can connect and pair with TouchPortal, you will be able to debug.
 
 You might instead want to attach to the process, but then you must have the output to this folder and all of that.<br />
-Much simpler and less pain to just to the things above instead.
+Much simpler and less pain to just to the things above instead.<br />
+
+TouchPortal will not magically do anything when the `entry.tp` file is changed.<br />
+So the simplest on `entry.tp` changes is to restart TouchPortal.
