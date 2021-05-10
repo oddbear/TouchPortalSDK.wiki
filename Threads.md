@@ -46,7 +46,7 @@ When the listener thread is closed, it would normally take down the whole proces
 However, to be sure, it could be a good idea to call `Environment.Exit(0);` from your plugin `OnClosedEvent` Method. <br />
 This way the plugin will exit, even if there are other foreground threads running.
 
-### Plugin Exceptions
+### Plugin Methods Execution
 All methods of the `ITouchPortalEventHandler` will be called from the listener thread.
 - By default the listener thread is locked until the call returns.
 > This might be changed in the future, if we run the plugin logic on a ThreadPool/Dispatcher/Execution thread instead.<br />
@@ -55,6 +55,8 @@ At least it is room for improvements here.
 > However, you might get some issued if using `async void`, that escapes this handler.<br />
 Wrap this then with a `try/catch` before calling anything, and handle it yourself.<br />
 This might be fixed with a custom SynchronizationContext, but that is probably not worth it.
+
+See [Parallelization](https://github.com/oddbear/TouchPortalSDK/wiki/Parallelization) for tips on how to get around this.
 
 ## Why not async/await?
 Async/await is a good approach in two scenarios _responsiveness_ and _scalability_.<br />
