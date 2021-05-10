@@ -1,3 +1,5 @@
+Also read [Getting started with Touch Portal](https://www.touch-portal.com/blog/post/tutorials/get_started_with_touch_portal.php)
+
 ### Getting started
 Before you do anything, you would need to create a `entry.tp` file, and pick a unique id for your plugin.
 
