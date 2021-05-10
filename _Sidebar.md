@@ -12,8 +12,8 @@
   * [Create a .tpp package](https://github.com/oddbear/TouchPortalSDK/wiki/Create-a-.tpp-package)
 * Troubleshooting
   * [Debugging](https://github.com/oddbear/TouchPortalSDK/wiki/Debugging)
-  * [Plugins](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-Plugins)
-  * [TouchPortal](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-TouchPortal)
+  * [Plugins Connection](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-Plugins)
+  * [TouchPortal Connections](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-TouchPortal)
 * How the SDK works
   * [Message types](https://github.com/oddbear/TouchPortalSDK/wiki/MessageTypes)
   * [Sockets](https://github.com/oddbear/TouchPortalSDK/wiki/Sockets)
