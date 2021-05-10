@@ -108,8 +108,9 @@ public class TouchPortalAsyncEventHandler : ITouchPortalEventHandler
     public TouchPortalAsyncEventHandler(ITouchPortalAsyncEventHandler asyncEventHandler,
                                         CancellationToken cancellationToken = default)
     {
-        //Pick a degree of parallelism number, or pass as a parameter, for all actions
-        var parallelism = 5; //Use 1 if you only want one action to run at each time.
+        //Pick a degree of parallelism number, or pass as a parameter, for all actions.
+        //Use 1 if you only want one action to run at each time, and then not lock the listener thread as a result.
+        var parallelism = 5;
         _throttling = new SemaphoreSlim(parallelism, parallelism);
 
         _asyncEventHandler = asyncEventHandler
