@@ -1,3 +1,5 @@
+### Do you use the same PluginId as in entry.tp?
+
 ### Have TouchPortal loaded the license?
 > Custom plugins does not work if the license is not loaded.<br />
 > Yes... you need to pay to be able to develop.<br />
@@ -20,10 +22,10 @@
 
 ### Check logs in TouchPortal.
 
-### Check that the plugin is started
+### Check that the plugin is started.
 >From TouchPortal UI > Settings > Plug-ins > Select Plugin > Start / Stop
 
-### Delete the Action and Recreate it.
+### Delete the Action and Recreate it in TouchPortal UI.
 > The id's might have changed.<br />
 > There are some issues in TouchPortal when updating lists.
 
