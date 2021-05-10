@@ -2,7 +2,7 @@
 Before you do anything, you would need to create a `entry.tp` file, and pick a unique id for your plugin.
 
 1. Create a folder under `%appdata%\TouchPortal\plugins\`, ex. `%appdata%\TouchPortal\plugins\SamplePlugin\`
-2. Create or copy the `entry.tp` file here. With the required properties.
+2. Create or copy the `entry.tp` file here. With the required properties _(example: an absolute minimum required on time of writing)_.
 ```json
 {
   "sdk": 3,
