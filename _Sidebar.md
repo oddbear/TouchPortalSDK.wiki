@@ -11,7 +11,7 @@
   * TODO: Plugins with GUI
   * [Create a .tpp package](https://github.com/oddbear/TouchPortalSDK/wiki/Create-a-.tpp-package)
 * Troubleshooting
-  * [Debugging](https://github.com/oddbear/TouchPortalSDK/wiki/Debugging)
+  * [Debugging Code](https://github.com/oddbear/TouchPortalSDK/wiki/Debugging)
   * [Plugins Connection](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-Plugins)
   * [TouchPortal Connections](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-TouchPortal)
 * How the SDK works
