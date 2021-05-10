@@ -32,5 +32,8 @@
 ### Check Task Manager (if the plugin starts an application)
 > It also might be a issue with multiple instances of the plugin being started.
 
+### Check Firewall settings
+> If the plugin needs an opening in the firewall, this might cause issues under development.
+
 ### Uninstall the plugin and reinstall it
 > Also check that the folder is cleared `%appdata%\TouchPortal\plugins\<plugin name>\`
