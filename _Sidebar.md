@@ -6,7 +6,7 @@
   * TODO: Events
   * TODO: States
   * TODO: Lists
-  * TODO: Parallelization
+  * [Parallelization](https://github.com/oddbear/TouchPortalSDK/wiki/Parallelization)
   * TODO: Graphics / Images
   * TODO: Debugging
   * [Create a .tpp package](https://github.com/oddbear/TouchPortalSDK/wiki/Create-a-.tpp-package)
