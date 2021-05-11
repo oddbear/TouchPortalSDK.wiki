@@ -11,7 +11,8 @@ A protip, the people on the [TouchPortal discord server](https://discord.com/inv
 - Target Full Framework and dotnet core:
 >This plugin targets `netstandard2.0`, and is used both with FullFramework and dotnet core projects.<br />
 Reason for supporting Full Framework is that there is certain things that dotnet core does not support well on Windows yet, ex. Bluetooth stacks.<br />
-Also some applications with plugin support does not support dotnet core type projects.
+Also some applications with plugin support does not support dotnet core type projects.<br />
+And you have a quite high guarantee that .Net Framework is pre installed (ex. .Net 4.7.2 is installed with the April 2018 Windows Update ).
 
 - A simple NuGet:
 > When we do changes in this SDK, it will deploy as a [NuGet package](https://www.nuget.org/packages/TouchPortalSDK) for simple use.
