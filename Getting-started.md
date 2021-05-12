@@ -1,6 +1,13 @@
-Also read [Getting started with Touch Portal](https://www.touch-portal.com/blog/post/tutorials/get_started_with_touch_portal.php)
+### Getting started - Touch Portal
 
-### Getting started
+Touch Portal has several resources available:
+
+* [Touch Portal Guides](https://www.touch-portal.com/blog/post/tutorials/get_started_with_touch_portal.php)
+* [Touch Portal Blog](https://www.touch-portal.com/blog/)
+* [Touch Portal API Documentation](https://www.touch-portal.com/api/index.php?section=intro)
+* [Touch Portal Discord](https://discord.com/invite/MgxQb8r)
+
+### Getting started Plugin - Entry.tp
 Before you do anything, you would need to create a `entry.tp` file, and pick a unique id for your plugin.
 
 1. Create a folder under `%appdata%\TouchPortal\plugins\`, ex. `%appdata%\TouchPortal\plugins\SamplePlugin\`
@@ -21,7 +28,7 @@ _(example: an absolute minimum required on the time of writing)_
 > It should now show under the plugins dropdown in `settings > plug-ins`.<br />
 No code should be required yet. Actions, events, etc. you must add to categories.
 
-### Getting started (code)
+### Getting started Plugin - Code Behind
 To start the SDK you need to do tree things:
 
 1. Implement the interface `ITouchPortalEventHandler`
