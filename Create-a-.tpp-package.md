@@ -19,7 +19,7 @@ If you install your plugin, then the folder above should include a folder with t
 
 ### Pipelines
 
-For github action pipelines, it would be something like (using dotnet core type csproj):
+For github action pipelines, it would be something like _(using dotnet core type csproj)_:
 ```yaml
 name: .NET
 
