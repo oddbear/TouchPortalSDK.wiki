@@ -1,4 +1,4 @@
-### Getting started - Touch Portal
+### Getting started Touch Portal
 
 Touch Portal has several resources available:
 
