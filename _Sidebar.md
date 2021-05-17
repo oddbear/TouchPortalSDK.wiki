@@ -6,7 +6,7 @@
   * TODO: Events
   * TODO: States
   * TODO: Lists
-  * TODO: Logging
+  * [Logging](https://github.com/oddbear/TouchPortalSDK/wiki/Logging)
   * [Parallelization](https://github.com/oddbear/TouchPortalSDK/wiki/Parallelization)
   * TODO: Graphics / Images
   * TODO: Plugins with GUI
