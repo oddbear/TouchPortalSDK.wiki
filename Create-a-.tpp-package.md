@@ -1,11 +1,18 @@
-A TouchPortal plugin is deployed as a .tpp package. The `.tpp` extension is just a `.zip` file renamed.<br />
-**Warning: The `Windows Native ZIP (Send to archive)` and `PowerShell CompressArchive` does not make `.zip` files that Touch Portal understand.**
+A TouchPortal plugin is deployed as a .tpp package. The `.tpp` extension is _just_ a `.zip` file renamed.<br />
 
 ### Manual
 
 Publish to folder and zip the folder, rename the extension. Simple as that.
 
-7Zip with it's defaults should work great for this.
+**Warning: Not all zip files are equal. Some formats TP will tell was installed but nothing was, some formats needs a restart of TP, and some just works.**
+
+Tools tested (Windows):
+* Not working: Windows Native ZIP
+* Not working: PowerShell Compress-Archive
+* Nor working: .Net / PowerShell System.IO.Compression
+* Works partially: tar -acf out.zip foldername
+* Works: 7-Zip
+> 7-Zip with it's zip defaults works best, and is recommended.
 
 In this package, you would like to have root folder, **don't** put you plugin files at root.<br />
 ```
