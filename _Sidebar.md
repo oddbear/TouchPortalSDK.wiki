@@ -2,10 +2,8 @@
 * Development
   * [Getting started](https://github.com/oddbear/TouchPortalSDK/wiki/Getting-started)
   * TODO: Entry.tp
-  * TODO: Actions
+  * TODO: Commands
   * TODO: Events
-  * TODO: States
-  * TODO: Lists
   * [Logging](https://github.com/oddbear/TouchPortalSDK/wiki/Logging)
   * [Parallelization](https://github.com/oddbear/TouchPortalSDK/wiki/Parallelization)
   * TODO: Graphics / Images
