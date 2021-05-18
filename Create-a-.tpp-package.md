@@ -4,7 +4,9 @@ A TouchPortal plugin is deployed as a .tpp package. The `.tpp` extension is _jus
 
 Publish to folder and zip the folder, rename the extension. Simple as that.
 
-**Warning: Not all zip files are equal. Some formats TP will tell was installed but nothing was, some formats needs a restart of TP, and some just works.**
+**Warning: Not all zip files are equal.<br />
+Some formats TP will tell was installed but nothing was, some formats needs a restart of TP to work, and some just works.**<br />
+_(checking plugin status in settings after install is a good idea)_
 
 Tools tested (Windows):
 * Not working: Windows Native ZIP
