@@ -18,7 +18,7 @@ In this package, you would like to have root folder, **don't** put you plugin fi
 Theese files will be installed to `%appdata%\TouchPortal\plugins`, this is why you need that extra folder on root.
 If you install your plugin, then the folder above should include a folder with the plugin name.
 
-### Pipelines
+### GitHub Actions Pipelines
 
 For github action pipelines, it would be something like _(using dotnet core type csproj)_:
 ```yaml
