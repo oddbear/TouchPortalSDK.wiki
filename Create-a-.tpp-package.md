@@ -1,5 +1,5 @@
 A TouchPortal plugin is deployed as a .tpp package. The `.tpp` extension is just a `.zip` file renamed.<br />
-**Warning: The native Windows ZIP library does not make `.zip` files that Touch Portal understand.**
+**Warning: The `Windows Native ZIP (Send to archive)` and `PowerShell CompressArchive` does not make `.zip` files that Touch Portal understand.**
 
 ### Manual
 
