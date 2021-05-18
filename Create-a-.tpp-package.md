@@ -70,5 +70,5 @@ jobs:
 ```
 This will build, publish and create a package under Releases in github, every time you tag a commit with a tag starting on v. Ex. v1, v2, v3 etc.
 
-This example is taken from [TouchPortal.Plugin.HotKey](https://github.com/oddbear/TouchPortal.Plugin.HotKey/actions) and [TouchPortal.Plugin.AudioMonitor](https://github.com/oddbear/TouchPortal.Plugin.AudioMonitor/actions).<br />
+This example is taken from [TouchPortal.Plugin.HotKey](https://github.com/oddbear/TouchPortal.Plugin.HotKey/actions) and [TouchPortal.Plugin.AudioMonitor](https://github.com/oddbear/TouchPortal.Plugin.AudioMonitor/actions) _(also has pre-release pipeline)_.<br />
 And therefor uses `windows-latest`, but you can use linux if you want. Feedback and other suggestions are welcome.
