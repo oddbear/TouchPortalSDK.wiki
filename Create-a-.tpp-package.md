@@ -11,7 +11,10 @@ _(checking plugin status in settings after install is a good idea)_
 Tools tested (Windows):
 * Not working: Windows Native ZIP
 * Not working: PowerShell Compress-Archive
-* Nor working: .Net / PowerShell System.IO.Compression
+* Works partially: .Net / PowerShell System.IO.Compression
+> You will need to add a folder entry ex. `archive.CreateEntry($"{directoryName}/");`, <br />
+> then create file entries as `archive.CreateEntryFromFile(file, Path.Combine(directoryName, Path.GetFileName(file)));`.<br />
+> If the directory entry is not created, the plugin will not install. See [Zipping and Unzipping in Java](https://www.baeldung.com/java-compress-and-uncompress) for example of the issue in Java Zip.
 * Works partially: tar -acf out.zip foldername
 * Works: 7-Zip
 > 7-Zip with it's zip defaults works best, and is recommended.
