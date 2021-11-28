@@ -9,6 +9,7 @@
   * TODO: Graphics / Images
   * TODO: Plugins with GUI
   * [Create a .tpp package](https://github.com/oddbear/TouchPortalSDK/wiki/Create-a-.tpp-package)
+  * TODO: Creating a installer
 * Troubleshooting
   * [Debugging Code](https://github.com/oddbear/TouchPortalSDK/wiki/Debugging)
   * [Plugins Connection](https://github.com/oddbear/TouchPortalSDK/wiki/Troubleshooting-Plugins)
